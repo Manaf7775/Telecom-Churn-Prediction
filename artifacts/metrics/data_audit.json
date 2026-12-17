@@ -1,0 +1,12 @@
+{
+  "rows": 5986,
+  "raw_columns": 22,
+  "features": 19,
+  "retained": 4399,
+  "churned": 1587,
+  "churn_rate": 0.2651186100902105,
+  "duplicate_ids": 0,
+  "invalid_total_charges": 10,
+  "zero_tenure_filled": 10,
+  "remaining_missing": 0
+}

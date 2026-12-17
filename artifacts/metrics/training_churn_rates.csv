@@ -1,0 +1,19 @@
+feature,category,customers,churned,churn_rate
+Contract,Month-to-month,2594,1125,0.4336931380107941
+Contract,One year,1026,110,0.10721247563352826
+Contract,Two year,1168,34,0.02910958904109589
+InternetService,DSL,1622,315,0.1942046855733662
+InternetService,Fiber optic,2114,875,0.4139072847682119
+InternetService,No,1052,79,0.07509505703422054
+PaymentMethod,Bank transfer (automatic),1042,176,0.1689059500959693
+PaymentMethod,Credit card (automatic),1030,151,0.14660194174757282
+PaymentMethod,Electronic check,1603,722,0.4504054897067998
+PaymentMethod,Mailed check,1113,220,0.1976639712488769
+TechSupport,No,2363,981,0.4151502327549725
+TechSupport,No internet service,1052,79,0.07509505703422054
+TechSupport,Yes,1373,209,0.15222141296431171
+OnlineSecurity,No,2380,994,0.4176470588235294
+OnlineSecurity,No internet service,1052,79,0.07509505703422054
+OnlineSecurity,Yes,1356,196,0.14454277286135694
+SeniorCitizen,0,4010,941,0.2346633416458853
+SeniorCitizen,1,778,328,0.42159383033419023

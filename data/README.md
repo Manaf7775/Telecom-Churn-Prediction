@@ -1,0 +1,1 @@
+Place the original instructor-provided `Project2_dataset.csv` in `data/raw/`. The original private ZIP includes a local copy; this repository does not. `sha256.txt` records the original file hash. Git excludes the CSV because redistribution rights are unknown; confirm permission before sharing. All published charts and metrics are aggregate, not individual records.
